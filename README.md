@@ -160,8 +160,6 @@ The backend supports these environment variables:
 | `OLLAMA_MODEL` | `llama3.1` | Ollama model name |
 | `CORS_ORIGINS` | localhost URLs | Allowed frontend origins |
 
-## LLM Modes
-
 ### Heuristic Mode
 
 Default mode. No external model required.
@@ -241,6 +239,7 @@ Current automated tests cover:
 - API ingestion
 - external database ingestion
 - dashboard creation
+- you can also test yourself using the test cases files in the root folder
 
 ## GitHub Upload Notes
 
@@ -258,6 +257,3 @@ Before pushing:
 - Configure real authentication, HTTPS, and rate limiting
 - Add background jobs for scheduled reports and refresh workflows
 
-## License
-
-Add your preferred license before publishing publicly on GitHub.
